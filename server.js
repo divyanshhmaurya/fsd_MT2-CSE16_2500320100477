@@ -1,5 +1,6 @@
 const express = require('express');
 const mongoose = require('mongoose');
+const cartRoutes = require('./cart/cartroutes');
 
 const app = express();
 const PORT = 3005;
@@ -22,6 +23,10 @@ const productSchema = new mongoose.Schema({
 });
 
 const Product = mongoose.model('Product', productSchema);
+
+// Cart Routes
+app.use('/api/cart', cartRoutes);
+
 app.post('/api/products', async (req, res) => {
   try {
     const product = await Product.create(req.body);
