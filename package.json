@@ -1,0 +1,27 @@
+{
+  "name": "fsd_mt2-cse16_2500320100477",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divyanshhmaurya/fsd_MT2-CSE16_2500320100477.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/divyanshhmaurya/fsd_MT2-CSE16_2500320100477/issues"
+  },
+  "homepage": "https://github.com/divyanshhmaurya/fsd_MT2-CSE16_2500320100477#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  }
+}
